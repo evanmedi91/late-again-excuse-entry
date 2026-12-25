@@ -25,3 +25,6 @@ python3 main.py
 ```
 
 This prints the entry. If `MAKEFUN_OUTPUT_DIR` is set, it also writes the entry to `$MAKEFUN_OUTPUT_DIR/entry.txt`.
+
+
+[![make.fun](https://make.fun/badge/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89) [![rank](https://make.fun/badge/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89/evanmedi91/late-again-excuse-entry/rank.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89/leaderboard) [![reward](https://make.fun/badge/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89/evanmedi91/late-again-excuse-entry/reward.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89/leaderboard)
